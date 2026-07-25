@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BBQ Shack Replica — Wood-Fired Smokehouse</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand"><span class="brand-mark">●</span> BBQ Shack Replica</a>
+    <nav class="nav-links">
+      <a href="index.html" data-nav="index.html" class="active">Home</a>
+      <a href="menu.html" data-nav="menu.html">Menu</a>
+      <a href="contact.html" data-nav="contact.html">Contact Us</a>
+      <a href="privacy.html" data-nav="privacy.html">Privacy Policy</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><span data-icon="gear"></span></button>
+      <div id="headerAuthSlot"></div>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu"><span data-icon="menu"></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Wood-Fired · Since Day One</span>
+        <h1>Low. Slow. <span>Smoked to order.</span></h1>
+        <p>Real oak-smoked brisket, ribs, and pulled pork — build your own plate, track it from pit to pickup, and never wonder where your order stands.</p>
+        <div class="hero-actions">
+          <a href="menu.html" class="btn btn-primary">View Full Menu</a>
+          <a href="register.html" class="btn btn-ghost">Create an Account</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="ember-field">
+          <span class="ember"></span><span class="ember"></span><span class="ember"></span>
+          <span class="ember"></span><span class="ember"></span><span class="ember"></span>
+        </div>
+        <div id="heroArtHolder"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Fan Favorites</span>
+        <h2>Straight off the smoker</h2>
+        <p>A taste of what's on the menu today. Every plate starts with the same fire, finishes with your choice of sides and sauce.</p>
+      </div>
+      <div class="featured-grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container story-band">
+      <div>
+        <span class="eyebrow">Our Story</span>
+        <h2>Built around one smoker and a lot of patience</h2>
+        <p>BBQ Shack Replica started as a single offset smoker and a rule that never changed: nothing leaves the pit before it's ready. That means real hardwood smoke, long cook times, and a menu built around what actually tastes right — not what's fast.</p>
+        <div class="stat-row">
+          <div class="stat"><strong>14 hrs</strong><span>Brisket Smoke Time</span></div>
+          <div class="stat"><strong>100%</strong><span>Oak &amp; Hickory Wood</span></div>
+          <div class="stat"><strong>4</strong><span>House-Made Sauces</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:14px;">How ordering works</h3>
+        <ul class="info-list">
+          <li><span class="info-icon" data-icon="cart"></span><span>Sign in, then build a plate: pick a meat, two sides, and a sauce.</span></li>
+          <li><span class="info-icon" data-icon="clock"></span><span>Track your order live as it moves from Pending to Preparing to Completed.</span></li>
+          <li><span class="info-icon" data-icon="arrowRight"></span><span>Reorder past plates in one click from your Order History.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-band">
+        <h2>Hungry yet?</h2>
+        <p>Create a free account and build your first Smoke Plate in under a minute.</p>
+        <a href="register.html" class="btn btn-primary">Get Started</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>BBQ Shack Replica</h4>
+        <p>A wood-fired smokehouse concept, built as a frontend-only ordering experience with Local Storage.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Sign In</a>
+        <a href="register.html">Create Account</a>
+        <a href="admin/admin-login.html">Admin Login</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>412 Ember Row, Smoke City</p>
+        <p>Open Daily · 11am – 9pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> BBQ Shack Replica. Class project — all data stored locally in your browser.</span>
+      <span>Frontend-only build: HTML · CSS · JavaScript · Local Storage</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/icons.js"></script>
+<script src="js/illustrations.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/orders.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.getElementById("heroArtHolder").innerHTML = heroIllustration();
+</script>
+</body>
+</html>

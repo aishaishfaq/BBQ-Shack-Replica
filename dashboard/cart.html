@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart — BBQ Shack Replica</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="../index.html" class="brand"><span class="brand-mark">●</span> BBQ Shack Replica</a>
+    <nav class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../menu.html">Menu</a>
+      <a href="../contact.html">Contact Us</a>
+      <a href="../privacy.html">Privacy Policy</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><span data-icon="gear"></span></button>
+      <div id="headerAuthSlot"></div>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu"><span data-icon="menu"></span></button>
+  </div>
+</header>
+
+<div class="dash-shell">
+  <aside class="dash-sidebar">
+    <div class="dash-user">
+      <div class="dash-avatar" data-user-avatar></div>
+      <div>
+        <div class="dash-user-name" data-user-name></div>
+        <div class="dash-user-role">Customer</div>
+      </div>
+    </div>
+    <nav class="dash-nav">
+      <a href="dashboard.html"><span data-icon="grid"></span> Overview</a>
+      <a href="profile.html"><span data-icon="user"></span> Profile</a>
+      <a href="cart.html" class="active"><span data-icon="cart"></span> Cart</a>
+      <a href="orders.html"><span data-icon="list"></span> Orders</a>
+      <a href="settings.html"><span data-icon="gear"></span> Settings</a>
+      <div class="divider"></div>
+      <a href="../index.html"><span data-icon="home"></span> Back to Site</a>
+      <a href="#" id="sidebarLogout"><span data-icon="logout"></span> Sign Out</a>
+    </nav>
+  </aside>
+
+  <main class="dash-main">
+    <div class="dash-head">
+      <div>
+        <h1>Build Your Smoke Plate</h1>
+        <p>Pick one meat, two sides, and a sauce. Price updates live as you build.</p>
+      </div>
+    </div>
+
+    <div id="comboBuilder" class="builder-grid">
+      <div>
+        <div class="panel">
+          <div class="builder-step">
+            <h4><span class="step-num">1</span> Choose your meat</h4>
+            <div class="option-grid" id="meatOptions"></div>
+          </div>
+          <div class="builder-step">
+            <h4><span class="step-num">2</span> Choose two sides</h4>
+            <div class="option-grid" id="sideOptions"></div>
+          </div>
+          <div class="builder-step" style="margin-bottom:6px;">
+            <h4><span class="step-num">3</span> Choose your sauce</h4>
+            <div class="option-grid" id="sauceOptions"></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Your Cart</h3></div>
+          <div id="cartList"></div>
+          <div class="summary-line total" style="margin-top:10px;">
+            <span>Cart Total</span>
+            <span id="cartGrandTotal">$0.00</span>
+          </div>
+          <button class="btn btn-success btn-block" id="checkoutBtn" style="margin-top:16px;" disabled>
+            Place Order
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel summary-panel">
+          <div class="panel-head"><h3>Plate Summary</h3></div>
+          <div id="builderSummary"></div>
+          <button class="btn btn-primary btn-block" id="addPlateBtn" style="margin-top:16px;" disabled>
+            <span data-icon="plus"></span> Add Plate to Cart
+          </button>
+          <div class="alert alert-success" id="builderNote" style="margin-top:14px;">Plate added to your cart.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="../js/icons.js"></script>
+<script src="../js/illustrations.js"></script>
+<script src="../js/storage.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/menu.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/orders.js"></script>
+<script src="../js/admin.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  document.getElementById("sidebarLogout").addEventListener("click", (e) => { e.preventDefault(); logoutUser(); });
+</script>
+</body>
+</html>

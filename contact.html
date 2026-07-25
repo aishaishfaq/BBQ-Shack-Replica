@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — BBQ Shack Replica</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand"><span class="brand-mark">●</span> BBQ Shack Replica</a>
+    <nav class="nav-links">
+      <a href="index.html" data-nav="index.html">Home</a>
+      <a href="menu.html" data-nav="menu.html">Menu</a>
+      <a href="contact.html" data-nav="contact.html" class="active">Contact Us</a>
+      <a href="privacy.html" data-nav="privacy.html">Privacy Policy</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><span data-icon="gear"></span></button>
+      <div id="headerAuthSlot"></div>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu"><span data-icon="menu"></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Get In Touch</span>
+      <h1>Contact Us</h1>
+      <p>Questions about an order, catering, or feedback on your last plate? Send a message and it's saved straight to our inbox.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-layout">
+      <div class="form-shell wide" style="margin:0;">
+        <div class="alert" id="contactAlert"></div>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">Full Name</label>
+            <input type="text" id="cName" placeholder="Jordan Smith">
+            <div class="field-error"></div>
+          </div>
+          <div class="field">
+            <label for="cEmail">Email Address</label>
+            <input type="email" id="cEmail" placeholder="you@example.com">
+            <div class="field-error"></div>
+          </div>
+          <div class="field">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" placeholder="How can we help?"></textarea>
+            <div class="field-error"></div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        </form>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:16px;">Visit the Shack</h3>
+        <ul class="info-list">
+          <li><span data-icon="pin"></span><span>412 Ember Row, Smoke City, TX 75001</span></li>
+          <li><span data-icon="phone"></span><span>(555) 019-2842</span></li>
+          <li><span data-icon="mail"></span><span>hello@bbqshackreplica.example</span></li>
+          <li><span data-icon="clock"></span><span>Open daily, 11:00 AM – 9:00 PM</span></li>
+        </ul>
+        <div class="card" style="margin-top:22px;">
+          <h3 style="margin-bottom:8px;font-size:1rem;">Prefer to order online?</h3>
+          <p style="font-size:0.9rem;margin-bottom:14px;">Sign in and build a Smoke Plate — ready for pickup, tracked live from Pending to Completed.</p>
+          <a href="menu.html" class="btn btn-ghost btn-sm">Browse Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>BBQ Shack Replica</h4>
+        <p>A wood-fired smokehouse concept, built as a frontend-only ordering experience with Local Storage.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Sign In</a>
+        <a href="register.html">Create Account</a>
+        <a href="admin/admin-login.html">Admin Login</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>412 Ember Row, Smoke City</p>
+        <p>Open Daily · 11am – 9pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> BBQ Shack Replica. Class project — all data stored locally in your browser.</span>
+      <span>Frontend-only build: HTML · CSS · JavaScript · Local Storage</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/icons.js"></script>
+<script src="js/illustrations.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/orders.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

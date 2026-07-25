@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — BBQ Shack Replica</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand"><span class="brand-mark">●</span> BBQ Shack Replica</a>
+    <nav class="nav-links">
+      <a href="index.html" data-nav="index.html">Home</a>
+      <a href="menu.html" data-nav="menu.html" class="active">Menu</a>
+      <a href="contact.html" data-nav="contact.html">Contact Us</a>
+      <a href="privacy.html" data-nav="privacy.html">Privacy Policy</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><span data-icon="gear"></span></button>
+      <div id="headerAuthSlot"></div>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu"><span data-icon="menu"></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Full Menu</span>
+      <h1>Everything off the smoker</h1>
+      <p>Browse every meat, side, sauce, and drink. Sign in to build a full Smoke Plate, or add drinks and extra sides straight to your cart.</p>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="menu-toolbar">
+      <div class="search-box">
+        <span data-icon="search"></span>
+        <input type="text" id="menuSearch" placeholder="Search the menu...">
+      </div>
+      <div class="filter-chips">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="meat">Smoked Meats</button>
+        <button class="chip" data-filter="side">Sides</button>
+        <button class="chip" data-filter="sauce">Sauces</button>
+        <button class="chip" data-filter="drink">Drinks</button>
+      </div>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>BBQ Shack Replica</h4>
+        <p>A wood-fired smokehouse concept, built as a frontend-only ordering experience with Local Storage.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Sign In</a>
+        <a href="register.html">Create Account</a>
+        <a href="admin/admin-login.html">Admin Login</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>412 Ember Row, Smoke City</p>
+        <p>Open Daily · 11am – 9pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> BBQ Shack Replica. Class project — all data stored locally in your browser.</span>
+      <span>Frontend-only build: HTML · CSS · JavaScript · Local Storage</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/icons.js"></script>
+<script src="js/illustrations.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/orders.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
