@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manage Menu — BBQ Shack Replica Admin</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="../index.html" class="brand"><span class="brand-mark">●</span> BBQ Shack Replica <span style="font-size:0.7rem;color:var(--color-text-dim);font-weight:500;">Admin</span></a>
+    <nav class="nav-links"></nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><span data-icon="gear"></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="dash-shell">
+  <aside class="dash-sidebar">
+    <div class="dash-user">
+      <div class="dash-avatar">A</div>
+      <div>
+        <div class="dash-user-name">Admin</div>
+        <div class="dash-user-role">Staff Account</div>
+      </div>
+    </div>
+    <nav class="dash-nav">
+      <a href="admin-dashboard.html"><span data-icon="chart"></span> Dashboard</a>
+      <a href="admin-menu.html" class="active"><span data-icon="menu"></span> Manage Menu</a>
+      <a href="admin-orders.html"><span data-icon="list"></span> Manage Orders</a>
+      <a href="admin-users.html"><span data-icon="users"></span> Manage Users</a>
+      <div class="divider"></div>
+      <a href="../index.html"><span data-icon="home"></span> Back to Site</a>
+      <a href="#" id="sidebarLogout"><span data-icon="logout"></span> Sign Out</a>
+    </nav>
+  </aside>
+
+  <main class="dash-main">
+    <div class="dash-head">
+      <div>
+        <h1>Manage Menu</h1>
+        <p>Add, edit, or remove items customers see on the Menu page and combo builder.</p>
+      </div>
+    </div>
+
+    <div class="panel" style="max-width:520px;">
+      <div class="panel-head">
+        <h3 id="menuFormTitle">Add Menu Item</h3>
+        <button class="btn btn-ghost btn-sm" id="cancelEditBtn" style="display:none;">Cancel Edit</button>
+      </div>
+      <form id="menuItemForm" novalidate>
+        <div class="field">
+          <label for="miName">Item Name</label>
+          <input type="text" id="miName" placeholder="Smoked Turkey Breast" required>
+        </div>
+        <div class="field">
+          <label for="miCategory">Category</label>
+          <select id="miCategory" required>
+            <option value="">Select a category</option>
+            <option value="meat">Smoked Meat</option>
+            <option value="side">Side</option>
+            <option value="sauce">Sauce</option>
+            <option value="drink">Drink</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="miPrice">Price (USD)</label>
+          <input type="number" id="miPrice" min="0" step="0.25" placeholder="9.50" required>
+        </div>
+        <div class="field">
+          <label for="miDescription">Description</label>
+          <textarea id="miDescription" placeholder="Short description shown on the menu card." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Save Item</button>
+      </form>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h3>Current Menu</h3></div>
+      <table class="data-table">
+        <thead><tr><th>Name</th><th>Category</th><th>Price</th><th>Actions</th></tr></thead>
+        <tbody id="adminMenuBody"></tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+<script src="../js/icons.js"></script>
+<script src="../js/illustrations.js"></script>
+<script src="../js/storage.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/menu.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/orders.js"></script>
+<script src="../js/admin.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  document.getElementById("sidebarLogout").addEventListener("click", (e) => { e.preventDefault(); logoutAdmin(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — BBQ Shack Replica</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="../index.html" class="brand"><span class="brand-mark">●</span> BBQ Shack Replica <span style="font-size:0.7rem;color:var(--color-text-dim);font-weight:500;">Admin</span></a>
+    <nav class="nav-links"></nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><span data-icon="gear"></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="dash-shell">
+  <aside class="dash-sidebar">
+    <div class="dash-user">
+      <div class="dash-avatar">A</div>
+      <div>
+        <div class="dash-user-name">Admin</div>
+        <div class="dash-user-role">Staff Account</div>
+      </div>
+    </div>
+    <nav class="dash-nav">
+      <a href="admin-dashboard.html" class="active"><span data-icon="chart"></span> Dashboard</a>
+      <a href="admin-menu.html"><span data-icon="menu"></span> Manage Menu</a>
+      <a href="admin-orders.html"><span data-icon="list"></span> Manage Orders</a>
+      <a href="admin-users.html"><span data-icon="users"></span> Manage Users</a>
+      <div class="divider"></div>
+      <a href="../index.html"><span data-icon="home"></span> Back to Site</a>
+      <a href="#" id="sidebarLogout"><span data-icon="logout"></span> Sign Out</a>
+    </nav>
+  </aside>
+
+  <main class="dash-main">
+    <div class="dash-head">
+      <div>
+        <h1>Admin Dashboard</h1>
+        <p>A live snapshot computed entirely from Local Storage data.</p>
+      </div>
+    </div>
+
+    <div class="stat-cards" id="adminStatCards"></div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h3>Recent Orders</h3>
+        <a href="admin-orders.html" class="btn btn-ghost btn-sm">Manage Orders</a>
+      </div>
+      <table class="data-table">
+        <thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th></tr></thead>
+        <tbody id="adminRecentOrders"></tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+<script src="../js/icons.js"></script>
+<script src="../js/illustrations.js"></script>
+<script src="../js/storage.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/menu.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/orders.js"></script>
+<script src="../js/admin.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  document.getElementById("sidebarLogout").addEventListener("click", (e) => { e.preventDefault(); logoutAdmin(); });
+</script>
+</body>
+</html>
