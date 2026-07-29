@@ -379,7 +379,6 @@ body[data-theme="light"] .btn-ghost { color: var(--color-text-light); }
   align-items: center;
 }
 .stat-row { display: flex; gap: 34px; margin-top: 26px; }
-.stat { }
 .stat strong { display: block; font-family: var(--font-display); font-size: 2rem; color: var(--color-amber); }
 .stat span { font-size: 0.82rem; color: var(--color-text-dim); text-transform: uppercase; letter-spacing: 0.06em; }
 
