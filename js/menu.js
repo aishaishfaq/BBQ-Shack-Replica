@@ -36,8 +36,7 @@ function menuCardHTML(item, withAddButton) {
     : "";
   return `
     <article class="card" data-category="${item.category}" data-name="${item.name.toLowerCase()}">
-      <div class="dish-art">${dishIllustration(item.category)}</div>
-      <div class="eyebrow">${CATEGORY_LABELS[item.category] || item.category}</div>
+<div class="dish-art">${item.image ? `<img src="${item.image}" alt="${item.name}" class="dish-img">` : dishIllustration(item.category)}</div>      <div class="eyebrow">${CATEGORY_LABELS[item.category] || item.category}</div>
       <h3 class="dish-name">${item.name}</h3>
       <div class="dish-price">${item.price > 0 ? formatCurrency(item.price) : "Included"}</div>
       <p class="dish-desc">${item.description}</p>
