@@ -618,3 +618,13 @@ body[data-theme="light"] .field textarea {
   gap: 6px;
   line-height: 1;
 }
+.split-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.split-layout > * {
+  height: 100%;
+}
