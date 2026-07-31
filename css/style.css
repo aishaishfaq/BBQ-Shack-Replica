@@ -66,7 +66,8 @@ body[data-theme="light"] .site-footer {
 }
 
 body[data-theme="light"] .card,
-body[data-theme="light"] .panel {
+body[data-theme="light"] .panel,
+body[data-theme="light"] .form-shell {
   background: #FFFFFF;
   border-color: #E3D5C0;
   color: var(--color-text-light);
@@ -627,4 +628,69 @@ body[data-theme="light"] .field textarea {
 
 .split-layout > * {
   height: 100%;
+}
+/* =========================================================
+   LIGHT THEME — additional component overrides
+   ========================================================= */
+
+body[data-theme="light"] .search-box {
+  background: #FFFFFF;
+  border-color: #E3D5C0;
+}
+body[data-theme="light"] .search-box input {
+  color: var(--color-text-light);
+}
+body[data-theme="light"] .search-box input::placeholder {
+  color: #9C8B76;
+}
+body[data-theme="light"] .search-box svg {
+  color: #9C8B76;
+}
+
+body[data-theme="light"] .chip {
+  background: #FFFFFF;
+  border-color: #E3D5C0;
+  color: var(--color-text-light);
+}
+body[data-theme="light"] .chip.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #FFFFFF;
+}
+
+body[data-theme="light"] .dash-sidebar {
+  background: #FFFFFF;
+  border-color: #E3D5C0;
+}
+body[data-theme="light"] .dash-user-name,
+body[data-theme="light"] .dash-nav a {
+  color: var(--color-text-light);
+}
+body[data-theme="light"] .dash-nav a:hover {
+  background: #F3E9DA;
+}
+body[data-theme="light"] .dash-nav a.active {
+  background: rgba(210,105,30,0.14);
+  color: var(--color-accent);
+}
+
+body[data-theme="light"] .stat-card {
+  background: #FFFFFF;
+  border-color: #E3D5C0;
+}
+
+body[data-theme="light"] .role-tabs {
+  background: #F3E9DA;
+  border-color: #E3D5C0;
+}
+body[data-theme="light"] .role-tabs a {
+  color: #6B5A47;
+}
+body[data-theme="light"] .role-tabs a.active {
+  color: #FFFFFF;
+}
+
+body[data-theme="light"] .qty-controls button {
+  border-color: #E3D5C0;
+  color: var(--color-text-light);
 }
